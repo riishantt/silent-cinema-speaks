@@ -1,0 +1,39 @@
+{
+  "note": "Imagined dialogue. The film is silent: the characters' lines were written for this project. Only the lines marked 'title card' come from the film's own cards.",
+  "end": 90,
+  "languages": [
+    ["hi-IN", "Hindi", "हिन्दी"], ["ta-IN", "Tamil", "தமிழ்"], ["bn-IN", "Bengali", "বাংলা"],
+    ["mr-IN", "Marathi", "मराठी"], ["te-IN", "Telugu", "తెలుగు"], ["gu-IN", "Gujarati", "ગુજરાતી"],
+    ["kn-IN", "Kannada", "ಕನ್ನಡ"], ["ml-IN", "Malayalam", "മലയാളം"], ["pa-IN", "Punjabi", "ਪੰਜਾਬੀ"],
+    ["od-IN", "Odia", "ଓଡ଼ିଆ"], ["en-IN", "English", "English"]
+  ],
+  "characters": {
+    "narrator": {"label": "Narrator", "gender": "Male",   "pitch": 150, "hi-IN": ["bulbul:v4-flash", "anand_hi_documentary"], "other": ["bulbul:v3", "ashutosh"]},
+    "king":     {"label": "King",     "gender": "Male",   "pitch": 190, "hi-IN": ["bulbul:v4-flash", "ashok_hi_news"],        "other": ["bulbul:v3", "kabir"]},
+    "queen":    {"label": "Queen",    "gender": "Female", "pitch": 330, "hi-IN": ["bulbul:v4-flash", "roopa_hi_companion"],   "other": ["bulbul:v3", "kavitha"]},
+    "citizen":  {"label": "Citizen",  "gender": "Male",   "pitch": 240, "hi-IN": ["bulbul:v4-flash", "shubh_hi_ecomm"],       "other": ["bulbul:v3", "mohit"]}
+  },
+  "scenes": [
+    {"title": "Title card", "start": 0},
+    {"title": "The archery lesson", "start": 11},
+    {"title": "The citizens arrive", "start": 30},
+    {"title": "The king goes hunting", "start": 39.5},
+    {"title": "Farewell", "start": 58},
+    {"title": "By the water", "start": 66}
+  ],
+  "lines": [
+    {"at": 1.5, "who": "narrator", "source": "title card", "text": "Phalke's Raja Harishchandra.",
+     "texts": {"hi-IN": "फाल्के कृत राजा हरिश्चन्द्र। पौराणिक कथानक।", "mr-IN": "फाळकेकृत राजा हरिश्चन्द्र. पौराणिक कथानक."}},
+    {"at": 11.5, "who": "narrator", "source": "imagined", "text": "In Ayodhya, a king teaches his son to shoot."},
+    {"at": 16, "who": "king",    "source": "imagined", "text": "Hold the bow steady, Rohit. Breathe, then let go."},
+    {"at": 21, "who": "queen",   "source": "imagined", "text": "Gently, my son. Your father missed his first ten arrows."},
+    {"at": 26, "who": "king",    "source": "imagined", "text": "Only nine. Your mother counts very strictly."},
+    {"at": 30.5, "who": "citizen", "source": "imagined", "text": "Great king, wild animals are ruining our fields. Please come and hunt them."},
+    {"at": 37, "who": "king",    "source": "imagined", "text": "Bring my bow."},
+    {"at": 41, "who": "narrator", "source": "title card", "text": "At the request of the citizens, the King goes out on a hunting excursion.",
+     "texts": {"hi-IN": "ग्रामीण प्रजा की विनती से राजा शिकार को जाते हैं।"}},
+    {"at": 58.5, "who": "queen",  "source": "imagined", "text": "Come back before dark. And keep your temper in the forest."},
+    {"at": 63, "who": "king",    "source": "imagined", "text": "I will. Keep the boy practising."},
+    {"at": 68, "who": "narrator", "source": "imagined", "text": "And so the hunt begins, beside the quiet water."}
+  ]
+}

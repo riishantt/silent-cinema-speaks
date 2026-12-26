@@ -289,6 +289,15 @@ class handler(BaseHTTPRequestHandler):
     def query(self):
         return dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(self.path).query))
 
+    def discard(self, length):
+        """Read and drop a body, up to a cap: closing with it unread resets the connection before the reply arrives."""
+        left = min(length, 4 * MAX_AUDIO)
+        while left > 0:
+            chunk = self.rfile.read(min(65536, left))
+            if not chunk:
+                return
+            left -= len(chunk)
+
     def paid(self):
         """Count one action that may spend credits."""
         if not allow("visitor:" + self.visitor(), PER_VISITOR) or not allow("server", PER_SERVER):
@@ -344,6 +353,7 @@ class handler(BaseHTTPRequestHandler):
         if not length.isdigit() or int(length) == 0:
             raise Problem(400, "Nothing was sent.")
         if int(length) > limit:
+            self.discard(int(length))
             raise Problem(413, "That is too long.")
         data = self.rfile.read(int(length))
 

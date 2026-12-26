@@ -197,7 +197,7 @@ KING_PROMPT = (
 def king_reply(text):
     def make():
         res = post_json("/v2/chat/completions", {
-            "model": CHAT_MODEL, "max_tokens": 200, "temperature": 0.7,
+            "model": CHAT_MODEL, "max_tokens": 600, "temperature": 0.7,
             "messages": [{"role": "system", "content": KING_PROMPT}, {"role": "user", "content": text}]})
         reply = (res["choices"][0]["message"].get("content") or "").split("</think>")[-1].strip().strip('"')
         if not reply:

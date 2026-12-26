@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silent Cinema Speaks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Silent Cinema Speaks</h1>
+  <p>Phalke's <em>Raja Harishchandra</em>, in your language</p>
+</header>
+<p id="mode" class="banner" hidden></p>
+<main>
+  <section class="stage">
+    <div class="screen">
+      <video id="film" muted playsinline preload="metadata"></video>
+      <div id="subtitle" aria-live="polite" hidden><b id="speaker"></b> <span id="words"></span></div>
+    </div>
+    <div class="controls">
+      <button id="play" class="primary">Play</button>
+      <select id="scene" aria-label="Pick a scene"></select>
+      <input id="seek" type="range" min="0" max="90" step="0.1" value="0" aria-label="Position in the film">
+      <span id="clock">0:00</span>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+  <aside>
+    <h2>The characters speak</h2>
+    <div id="languages"></div>
+    <p class="note" id="note"></p>
+  </aside>
+</main>
+<section class="own">
+  <h2>Say your own line</h2>
+  <p>Speak or type in any of these languages. A character repeats it in the language you picked, or the king answers you.</p>
+  <div class="row">
+    <button id="mic" class="mic">Speak</button>
+    <input id="line" type="text" maxlength="200" placeholder="Type a line, for example: Where are you going, my king?">
+  </div>
+  <div class="row">
+    <label>Voice <select id="who"></select></label>
+    <button id="say" class="primary">Say it</button>
+    <button id="ask">Ask the king</button>
+    <button id="again" hidden>Hear again</button>
+  </div>
+  <p id="answer" aria-live="polite"></p>
+</section>
+<details class="script">
+  <summary>The script</summary>
+  <ol id="script"></ol>
+</details>
+<footer>
+  Film from the Internet Archive, listed there as CC0. Voices and translation by Sarvam: Bulbul, Mayura, Saaras and Sarvam 105B.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

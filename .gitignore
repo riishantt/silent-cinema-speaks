@@ -7,3 +7,4 @@ __pycache__/
 public/film.mp4
 .vercel
 .DS_Store
+public/film.part

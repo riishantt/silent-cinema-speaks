@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/voice.py": { "maxDuration": 60, "excludeFiles": "{public,tests}/**" }
+  }
+}

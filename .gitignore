@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.cache/
+__pycache__/
+*.pyc
+public/film.mp4
+.vercel
+.DS_Store
